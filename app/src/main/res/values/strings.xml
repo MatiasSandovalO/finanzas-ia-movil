@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">FinanzasIA</string>
+
+    <!-- Auth -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="register_title">Crear Cuenta</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="name">Nombre</string>
+    <string name="login_button">Ingresar</string>
+    <string name="register_button">Registrarse</string>
+    <string name="no_account">¿No tienes cuenta?</string>
+    <string name="have_account">¿Ya tienes cuenta?</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="total_ingresos">Ingresos</string>
+    <string name="total_gastos">Gastos</string>
+    <string name="balance">Balance</string>
+    <string name="quick_actions">Acciones Rápidas</string>
+    <string name="view_all">Ver Todo</string>
+    <string name="scan_receipt">Escanear</string>
+
+    <!-- Transacciones -->
+    <string name="transactions_title">Transacciones</string>
+    <string name="add_transaction">Nueva Transacción</string>
+    <string name="amount">Monto</string>
+    <string name="category">Categoría</string>
+    <string name="description">Descripción</string>
+    <string name="merchant">Comercio</string>
+    <string name="date">Fecha</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="type_transaction">Tipo de transacción</string>
+    <string name="expense">Gasto</string>
+    <string name="income">Ingreso</string>
+
+    <!-- Reportes -->
+    <string name="reports_title">Reportes</string>
+    <string name="monthly_summary">Resumen Mensual</string>
+    <string name="expenses_by_category">Gastos por Categoría</string>
+
+    <!-- Perfil -->
+    <string name="profile_title">Perfil</string>
+    <string name="logout">Cerrar Sesión</string>
+
+    <!-- Mensajes -->
+    <string name="welcome">Hola, %s</string>
+    <string name="loading">Cargando…</string>
+    <string name="no_transactions">No hay transacciones</string>
+    <string name="transaction_saved">Transacción guardada</string>
+    <string name="transaction_deleted">Transacción eliminada</string>
+
+    <!-- Errores -->
+    <string name="error_connection">Error de conexión</string>
+    <string name="error_invalid_credentials">Email o contraseña incorrectos</string>
+    <string name="error_empty_fields">Por favor completa todos los campos</string>
+    <string name="error_invalid_email">Email inválido</string>
+    <string name="error_password_length">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="error_email_exists">El email ya está registrado</string>
+    <string name="error_generic">Ha ocurrido un error</string>
+
+    <!-- Scanner -->
+    <string name="camera_permission_required">Se requiere permiso de cámara</string>
+    <string name="capture">Capturar</string>
+    <string name="processing">Procesando imagen…</string>
+    <string name="ocr_success">Texto extraído exitosamente</string>
+    <string name="ocr_failed">No se pudo extraer texto del recibo</string>
+</resources>
